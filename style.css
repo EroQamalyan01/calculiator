@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 200px;
+}
+.calculiator{
+    border:5px solid aquamarine;
+    height: 410px;
+    width: 250px;
+    border-radius: 16px;
+    
+}
+.tvery{
+    width: 250px;
+    height: 150px;
+}
+.takimas{
+    height: 250px;
+    width: 250px;
+}
+.mas1{
+    height: 62.5px;
+    width: 245px;
+    display: flex;
+    border: 2px solid aquamarine;
+}
+.mek{
+    height: 62.5px;
+    width: 62.5px;
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: aquamarine;
+    border: 1px solid aquamarine;
+}
+.erku{
+    height: 62.5px;
+    width: 62.5px;
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: aquamarine;
+    border: 1px solid aquamarine;
+}
+.ereq{
+    height: 62.5px;
+    width: 62.5px;
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: aquamarine;
+
+}
+.nshanner{
+    height: 62.5px;
+    width: 62.5px;
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: white;
+    background-color: aquamarine;
+}
+.mas2{
+    height: 62.5px;
+    width: 245px;
+    display: flex;
+    border: 2px solid aquamarine;
+
+
+}
+.mas3{
+    height: 62.5px;
+    width: 245px;
+    display: flex;
+    border: 2px solid aquamarine;
+
+
+}
+.mas4{
+    height: 58px;
+    width: 245px;
+    display: flex;
+    border: 2px solid aquamarine;
+    border-bottom: none;
+
+}
